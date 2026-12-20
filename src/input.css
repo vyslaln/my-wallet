@@ -1,1 +1,156 @@
+/* 
+tailwind css'i sayfaya dahil etmek için import ediyoruz 
+importing Tailwind CSS to include it in the page 
+ */
+
 @import "tailwindcss";
+
+/* 
+tema renk tanımlamalarını yapıyoruz.
+defining the theme color tokens
+*/
+
+:root{
+    /* background */
+    --background: #f4f5f7;
+
+    /* surface */
+    --surface: #ffffff;
+    --surface-2: #f1f3f6;
+
+    /* border */
+    --border: #e4e7ec;
+
+    /* text */
+    --foreground: #101828;
+    --muted: #667085;
+
+    /* accent */
+    --accent: #f5b400;
+    --accent-text: #8a6100;
+    --accent-soft: #fff4d1;
+    --on-accent: #1a1400;
+
+    /* income & expense */
+    --income: #12a150;
+    --expense: #d92d20;
+
+    /* badges */
+    --badge-salary: #067647;
+    --badge-salary-bg: #dcfae6;
+    --badge-extra-income: #0e7090;
+    --badge-extra-income-bg: #d5f5f6;
+    --badge-debt: #b42318;
+    --badge-debt-bg: #fee4e2;
+    --badge-spending: #3538cd;
+    --badge-spending-bg: #e0eaff;
+    --badge-subscription: #6941c6;
+    --badge-subscription-bg: #f4ebff;
+    --badge-neutral: #475467;
+    --badge-neutral-bg: #f2f4f7;
+}
+
+.dark{
+    /* background */
+    --background: #0b0d12;
+
+    /* surface */ 
+    --surface: #141821;
+    --surface-2: #1c212c;
+
+    /* border */
+    --border: #262c38;
+
+    /* text */
+    --foreground: #f2f4f7;
+    --muted: #98a2b3;
+
+    /* accent */
+    --accent: #facc15;
+    --accent-text: #fde68a;
+    --accent-soft: #3a3110;
+    /*
+        on-accent iki temada da aynı renk. .dark'a yazılmasa da :root'taki değer kullanılırdı;
+        listeler tutarlı olsun diye burada da yazıyoruz.
+
+        on-accent has the same color in both themes. Even if it were not defined in .dark,
+        the value from :root would be used; we define it here to keep both lists consistent.
+    */
+    --on-accent: #1a1400;
+
+    /* income & expense */
+    --income: #4ade80;
+    --expense: #f97066;
+
+    /* badges */
+    --badge-salary: #75e0a7;
+    --badge-salary-bg: #123524;
+    --badge-extra-income: #67e3f9;
+    --badge-extra-income-bg: #0e3236;
+    --badge-debt: #fda29b;
+    --badge-debt-bg: #3d1714;
+    --badge-spending: #a4bcfd;
+    --badge-spending-bg: #172246;
+    --badge-subscription: #d6bbfb;
+    --badge-subscription-bg: #2a1846;
+    --badge-neutral: #98a2b3;
+    --badge-neutral-bg: #1f2430;
+}
+
+@theme inline{
+    /* background */
+    --color-background: var(--background);
+
+    /* surface */
+    --color-surface: var(--surface);
+    --color-surface-2: var(--surface-2);
+
+    /* border */
+    --color-border: var(--border);
+
+    /* text */
+    --color-foreground: var(--foreground);
+    --color-muted: var(--muted);
+
+    /* accent */
+    --color-accent: var(--accent);
+    --color-accent-text: var(--accent-text);
+    --color-accent-soft: var(--accent-soft);
+    --color-on-accent: var(--on-accent);
+
+    /* income & expense */
+    --color-income: var(--income);
+    --color-expense: var(--expense);
+
+    /* badges */
+    --color-badge-salary: var(--badge-salary);
+    --color-badge-salary-bg: var(--badge-salary-bg);
+    --color-badge-extra-income: var(--badge-extra-income);
+    --color-badge-extra-income-bg: var(--badge-extra-income-bg);
+    --color-badge-debt: var(--badge-debt);
+    --color-badge-debt-bg: var(--badge-debt-bg);
+    --color-badge-spending: var(--badge-spending);
+    --color-badge-spending-bg: var(--badge-spending-bg);
+    --color-badge-subscription: var(--badge-subscription);
+    --color-badge-subscription-bg: var(--badge-subscription-bg);
+    --color-badge-neutral: var(--badge-neutral);
+    --color-badge-neutral-bg: var(--badge-neutral-bg);
+}
+
+/* 
+dark mod için bir custom variant ekliyoruz
+adding a custom variant for dark mode 
+*/
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 
+Inter varsayılan font; Orbitron başlıklar, Oswald rakamlar için 
+Setting Inter as the default font, Orbitron for display and Oswald for numbers
+*/
+  
+@theme{
+    --font-sans: "Inter", sans-serif;
+    --font-display: "Orbitron", sans-serif;
+    --font-numbers: "Oswald", sans-serif;
+}
