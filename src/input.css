@@ -15,6 +15,8 @@ defining the theme color tokens
     --surface: #ffffff;
     --surface-2: #f1f3f6;
     --border: #e4e7ec;
+    --foreground: #101828;
+    --muted: #667085;
 }
 
 .dark{
@@ -22,6 +24,8 @@ defining the theme color tokens
     --surface: #141821;
     --surface-2: #1c212c;
     --border: #262c38;
+    --foreground: #f2f4f7;
+    --muted: #98a2b3;
 }
 
 @theme inline{
@@ -29,4 +33,6 @@ defining the theme color tokens
     --color-surface: var(--surface);
     --color-surface-2: var(--surface-2);
     --color-border: var(--border);
+    --color-foreground: var(--foreground);
+    --color-muted: var(--muted);
 }
