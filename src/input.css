@@ -34,6 +34,20 @@ defining the theme color tokens
     /* income & expense */
     --income: #12a150;
     --expense: #d92d20;
+
+    /* badges */
+    --badge-salary: #067647;
+    --badge-salary-bg: #dcfae6;
+    --badge-extra-income: #0e7090;
+    --badge-extra-income-bg: #d5f5f6;
+    --badge-debt: #b42318;
+    --badge-debt-bg: #fee4e2;
+    --badge-spending: #3538cd;
+    --badge-spending-bg: #e0eaff;
+    --badge-subscription: #6941c6;
+    --badge-subscription-bg: #f4ebff;
+    --badge-neutral: #475467;
+    --badge-neutral-bg: #f2f4f7;
 }
 
 .dark{
@@ -67,6 +81,20 @@ defining the theme color tokens
     /* income & expense */
     --income: #4ade80;
     --expense: #f97066;
+
+    /* badges */
+    --badge-salary: #75e0a7;
+    --badge-salary-bg: #123524;
+    --badge-extra-income: #67e3f9;
+    --badge-extra-income-bg: #0e3236;
+    --badge-debt: #fda29b;
+    --badge-debt-bg: #3d1714;
+    --badge-spending: #a4bcfd;
+    --badge-spending-bg: #172246;
+    --badge-subscription: #d6bbfb;
+    --badge-subscription-bg: #2a1846;
+    --badge-neutral: #98a2b3;
+    --badge-neutral-bg: #1f2430;
 }
 
 @theme inline{
@@ -93,5 +121,19 @@ defining the theme color tokens
     /* income & expense */
     --color-income: var(--income);
     --color-expense: var(--expense);
+
+    /* badges */
+    --color-badge-salary: var(--badge-salary);
+    --color-badge-salary-bg: var(--badge-salary-bg);
+    --color-badge-extra-income: var(--badge-extra-income);
+    --color-badge-extra-income-bg: var(--badge-extra-income-bg);
+    --color-badge-debt: var(--badge-debt);
+    --color-badge-debt-bg: var(--badge-debt-bg);
+    --color-badge-spending: var(--badge-spending);
+    --color-badge-spending-bg: var(--badge-spending-bg);
+    --color-badge-subscription: var(--badge-subscription);
+    --color-badge-subscription-bg: var(--badge-subscription-bg);
+    --color-badge-neutral: var(--badge-neutral);
+    --color-badge-neutral-bg: var(--badge-neutral-bg);
 }
 
