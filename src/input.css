@@ -1,1 +1,24 @@
+/* 
+tailwind css'i sayfaya dahil etmek için import ediyoruz 
+importing Tailwind CSS to include it in the page 
+ */
+
 @import "tailwindcss";
+
+/* 
+tema renk tanımlamalarını yapıyoruz.
+defining the theme color tokens
+*/
+
+:root{
+    --background: #f4f5f7;
+}
+
+.dark{
+    --background: #0b0d12;
+}
+
+@theme inline{
+    --color-background: var(--background);
+
+}
