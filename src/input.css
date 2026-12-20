@@ -137,3 +137,9 @@ defining the theme color tokens
     --color-badge-neutral-bg: var(--badge-neutral-bg);
 }
 
+/* 
+dark mod için bir custom variant ekliyoruz
+adding a custom variant for dark mode 
+*/
+
+@custom-variant dark (&:where(.dark, .dark *));
