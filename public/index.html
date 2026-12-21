@@ -24,11 +24,54 @@
             my-wallet <span aria-hidden="true" class="bg-accent w-0.75 h-5.5 rounded-xs"></span>
         </h1>
 
-        
+        <!-- Month info and note -->
+        <div class="gap-3 inline-flex items-center">
 
-        <div>
-            sağ
+            <!-- Month info -->
+            <div class="inline-flex items-center bg-surface border border-border rounded-full px-3.5 py-2 gap-2">
+                🗓️ 
+                <span class="text-sm font-semibold" id="month">  Aralık 2026</span>
+                <span class="inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold text-accent-text bg-accent-soft">Bu ay</span>
+            </div>
+
+            <!-- note -->
+            <div class="inline-flex items-center gap-1.5 text-muted ">
+                <span>🔒</span>
+                <span class="text-xs font-medium"> Geçmiş aylar yakında </span>
+            </div>
         </div>
+
+        <!-- Choosing theme and register buttons -->
+        <div class="inline-flex items-center">
+
+            <!-- choosing theme buttons -->
+            <div class="inline-flex items-center p-1 gap-1 bg-surface-2 border rounded-full">
+
+                <!-- light theme mode -->
+                <div class="rounded-full border text-center px-3 py-1.5 bg-surface shadow-xs">
+                    <button class="text-foreground text-[13px] font-semibold inline-flex items-center gap-1.5 bg-surface">
+                        <span class="text-[14px]">🔆</span> 
+                        Açık 
+                    </button>
+                </div>
+
+                <!-- dark theme mode -->
+                <div class="rounded-full border text-center px-3 py-1.5 bg-surface">
+                    <button class="text-foreground text-[13px] font-semibold inline-flex items-center gap-1.5 bg-surface shadow-xs">
+                        <span class="text-[14px]">🌙</span> 
+                        Koyu 
+                    </button>
+                </div>
+            </div>
+            <!-- register buttons -->
+            <div class="inline-flex items-center justify-between">
+                <button class="gap-1.5 rounded-full border px-3.5 py-2 text-[16px] font-semibold bg-accent text-on-accent ">
+                    <span class="text-[14px]">✚</span>
+                    Kayıt ekle
+                </button>
+            </div>
+        </div>
+
     </header>
 </body>
 </html> 
