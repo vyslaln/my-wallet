@@ -12,8 +12,26 @@
     
     <!-- Tailwind CSS -->
     <link rel="stylesheet" href="./dist/output.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="./favicon/favicon.svg" type="image/svg+xml">
 </head>
 <body class="bg-background text-foreground">
-    
+    <header class="flex items-center justify-between gap-4 px-10 py-8">
+        <!-- Logo -->
+        <h1 class="text-[22px] font-bold flex items-center gap-0.5">
+            my-wallet <span aria-hidden="true" class="bg-accent w-0.75 h-5.5 rounded-xs"></span>
+        </h1>
+
+        <!-- Month info and note -->
+        <div class="inline-flex items-center bg-surface border border-border rounded-full px-3.5 py-2 gap-2">
+            🗓️ <span class="text-sm font-semibold" id="month">  Aralık 2026</span>
+            <span class="inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold text-accent-text bg-accent-soft">Bu ay</span>
+        </div>
+
+        <div>
+            sağ
+        </div>
+    </header>
 </body>
 </html> 

@@ -148,7 +148,7 @@ adding a custom variant for dark mode
 Inter varsayılan font; Orbitron başlıklar, Oswald rakamlar için 
 Setting Inter as the default font, Orbitron for display and Oswald for numbers
 */
-  
+
 @theme{
     --font-sans: "Inter", sans-serif;
     --font-display: "Orbitron", sans-serif;
