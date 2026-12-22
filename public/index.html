@@ -12,8 +12,61 @@
     
     <!-- Tailwind CSS -->
     <link rel="stylesheet" href="./dist/output.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="./favicon/favicon.svg" type="image/svg+xml">
 </head>
 <body class="bg-background text-foreground">
-    
+
+    <header class="flex items-center justify-between gap-4 px-10 py-8">
+        <!-- Logo -->
+        <h1 class="text-[22px] font-bold flex items-center gap-0.5">
+            my-wallet <span aria-hidden="true" class="bg-accent w-0.75 h-5.5 rounded-xs"></span>
+        </h1>
+
+        <!-- Month info and note -->
+        <div class="gap-3 inline-flex items-center">
+
+            <!-- Month info -->
+            <div class="inline-flex items-center bg-surface border border-border rounded-full px-3.5 py-2 gap-2">
+                🗓️ 
+                <span class="text-sm font-semibold" id="month">  Aralık 2026</span>
+                <span class="inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold text-accent-text bg-accent-soft">Bu ay</span>
+            </div>
+
+            <!-- note -->
+            <div class="inline-flex items-center gap-1.5 text-muted ">
+                <span>🔒</span>
+                <span class="text-xs font-medium"> Geçmiş aylar yakında </span>
+            </div>
+        </div>
+
+        <!-- Choosing theme and add entry buttons -->
+        <div class="inline-flex items-center gap-3">
+
+            <!-- choosing theme buttons -->
+            <div class="inline-flex items-center p-1 gap-1 bg-surface-2 border border-border rounded-full">
+
+                <!-- light theme button -->
+                    <button class="text-foreground text-[13px] font-semibold inline-flex items-center gap-1.5 bg-surface rounded-full px-3 py-1.5 shadow-sm" type="button">
+                        <span class="text-[14px]">🔆</span> 
+                        Açık 
+                    </button>
+
+                <!-- dark theme button -->
+                    <button class="text-muted text-[13px] font-semibold inline-flex items-center gap-1.5 rounded-full px-3 py-1.5" type="button">
+                        <span class="text-[14px]">🌙</span> 
+                        Koyu 
+                    </button>
+            </div>
+
+            <!-- add entry button -->
+            <button class="inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-[9px] text-[14px] font-semibold bg-accent text-on-accent" type="button">
+                <span class="text-[16px]">✚</span>
+                Kayıt ekle
+            </button>
+        </div>
+
+    </header>
 </body>
 </html> 
