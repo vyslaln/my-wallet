@@ -1,24 +1,28 @@
 <!DOCTYPE html>
 <html lang="tr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Wallet</title>
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+
     <!-- Tailwind CSS -->
     <link rel="stylesheet" href="./dist/output.css">
 
     <!-- Favicon -->
     <link rel="icon" href="./favicon/favicon.svg" type="image/svg+xml">
 </head>
+
 <body class="bg-background text-foreground">
 
-    <header class="flex items-center justify-between gap-4 px-10 py-8">
+    <header class="max-w-360 mx-auto flex items-center justify-between gap-4 px-10 pt-8 pb-6">
         <!-- Logo -->
         <h1 class="text-[22px] font-bold flex items-center gap-0.5">
             my-wallet <span aria-hidden="true" class="bg-accent w-0.75 h-5.5 rounded-xs"></span>
@@ -29,9 +33,11 @@
 
             <!-- Month info -->
             <div class="inline-flex items-center bg-surface border border-border rounded-full px-3.5 py-2 gap-2">
-                🗓️ 
-                <span class="text-sm font-semibold" id="month">  Aralık 2026</span>
-                <span class="inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold text-accent-text bg-accent-soft">Bu ay</span>
+                🗓️
+                <span class="text-sm font-semibold" id="month"> Aralık 2026</span>
+                <span
+                    class="inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold text-accent-text bg-accent-soft">Bu
+                    ay</span>
             </div>
 
             <!-- note -->
@@ -48,25 +54,164 @@
             <div class="inline-flex items-center p-1 gap-1 bg-surface-2 border border-border rounded-full">
 
                 <!-- light theme button -->
-                    <button class="text-foreground text-[13px] font-semibold inline-flex items-center gap-1.5 bg-surface rounded-full px-3 py-1.5 shadow-sm" type="button">
-                        <span class="text-[14px]">🔆</span> 
-                        Açık 
-                    </button>
+                <button
+                    class="text-foreground text-[13px] font-semibold inline-flex items-center gap-1.5 bg-surface rounded-full px-3 py-1.5 shadow-sm"
+                    type="button">
+                    <span class="text-[14px]">🔆</span>
+                    Açık
+                </button>
 
                 <!-- dark theme button -->
-                    <button class="text-muted text-[13px] font-semibold inline-flex items-center gap-1.5 rounded-full px-3 py-1.5" type="button">
-                        <span class="text-[14px]">🌙</span> 
-                        Koyu 
-                    </button>
+                <button
+                    class="text-muted text-[13px] font-semibold inline-flex items-center gap-1.5 rounded-full px-3 py-1.5"
+                    type="button">
+                    <span class="text-[14px]">🌙</span>
+                    Koyu
+                </button>
             </div>
 
             <!-- add entry button -->
-            <button class="inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-[9px] text-[14px] font-semibold bg-accent text-on-accent" type="button">
+            <button
+                class="inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-[9px] text-[14px] font-semibold bg-accent text-on-accent"
+                type="button">
                 <span class="text-[16px]">✚</span>
                 Kayıt ekle
             </button>
         </div>
-
     </header>
+
+    <!-- main content-->
+    <main class="max-w-360 mx-auto px-10 flex flex-col gap-6">
+
+        <!-- summary cards -->
+        <section class="grid grid-cols-4 gap-4">
+
+            <!-- visually hidden heading: keeps the h1 > h2 > h3 order -->
+            <h2 class="sr-only">Özet</h2>
+
+            <!-- total income card -->
+            <div class="p-5 rounded-2xl border border-border bg-surface gap-2 flex flex-col">
+
+                <!-- title and icon-->
+                <div class="flex items-center justify-between">
+
+                    <!-- title -->
+                    <h3 class="text-muted text-[13px] font-medium">
+                        Toplam gelir
+                    </h3>
+
+                    <!-- icon -->
+                    <span
+                        class="inline-flex items-center justify-center size-6.5 rounded-lg bg-surface-2 text-income text-[14px]"
+                        aria-hidden="true">
+                        ↗
+                    </span>
+                </div>
+
+                <!-- amount -->
+                <p class="text-income text-[28px] font-bold leading-tight" id="total-income">
+                    ₺44.500,00
+                </p>
+
+                <!-- note -->
+                <p class="text-xs text-muted" id="total-income-note">
+                    3 kayıt · 2'si her ay
+                </p>
+            </div>
+
+            <!-- total expense card -->
+            <div class="p-5 rounded-2xl border border-border bg-surface gap-2 flex flex-col">
+
+                <!-- title and icon-->
+                <div class="flex items-center justify-between">
+
+                    <!-- title -->
+                    <h3 class="text-muted text-[13px] font-medium">
+                        Toplam gider
+                    </h3>
+
+                    <!-- icon -->
+                    <span
+                        class="inline-flex items-center justify-center size-6.5 rounded-lg bg-surface-2 text-expense text-[14px]"
+                        aria-hidden="true">
+                        ↙
+                    </span>
+                </div>
+
+                <!-- amount -->
+                <p class="text-expense text-[28px] font-bold leading-tight" id="total-expense">
+                    ₺8.479,98
+                </p>
+
+                <!-- category breakdown bar -->
+                <div class="flex gap-0.5 rounded-[3px] overflow-hidden">
+
+                    <!-- debt -->
+                    <div class="w-[67%] h-1.5 bg-badge-debt" id="debt-bar"></div>
+
+                    <!-- spending -->
+                    <div class="w-[29%] h-1.5 bg-badge-spending" id="spending-bar"></div>
+
+                    <!-- subscription -->
+                    <div class="w-[4%] h-1.5 bg-badge-subscription" id="subscription-bar"></div>
+                </div>
+
+                <!-- note -->
+                <p class="text-xs text-muted" id="total-expense-note">
+                    6 kayıt · 3 kategori
+                </p>
+            </div>
+
+            <!-- month-end balance card -->
+            <div class="p-5 rounded-2xl border border-border bg-surface gap-2 flex flex-col">
+
+                <!-- title -->
+                <h3 class="text-muted text-[13px] font-medium">
+                    Ay sonu kalan
+                </h3>
+
+                <!-- amount -->
+                <p class="text-[28px] font-bold leading-tight" id="remaining">
+                    ₺36.020,02
+                </p>
+
+                <!-- note -->
+                <p class="text-xs text-muted" id="remaining-note">
+                    Gelirin %81'i elinde
+                </p>
+            </div>
+
+            <!-- monthly recurring card -->
+            <div class="p-5 rounded-2xl border border-border bg-surface gap-2 flex flex-col">
+
+                <!-- title and icon-->
+                <div class="flex items-center justify-between">
+
+                    <!-- title -->
+                    <h3 class="text-muted text-[13px] font-medium">
+                        Her ay tekrar eden
+                    </h3>
+
+                    <!-- icon -->
+                    <span
+                        class="inline-flex items-center justify-center size-6.5 rounded-lg bg-surface-2 text-accent-text text-[14px]"
+                        aria-hidden="true">
+                        ⇄
+                    </span>
+                </div>
+
+                <!-- amount -->
+                <p class="text-accent-text text-[28px] font-bold leading-tight" id="recurring-total">
+                    ₺6.029,98
+                </p>
+
+                <!-- note -->
+                <p class="text-xs text-muted" id="recurring-total-note">
+                    4 sabit gider · gelecek aya taşınır
+                </p>
+            </div>
+        </section>
+    </main>
 </body>
-</html> 
+
+</html>
