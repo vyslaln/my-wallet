@@ -219,7 +219,7 @@
             <div class="flex-1 flex flex-col gap-6">
 
                 <!-- income table -->
-                <section class="rounded-2xl border border-border bg-surface">
+                <section class="rounded-2xl border border-border bg-surface overflow-hidden">
 
                     <!-- card header -->
                     <div class="flex items-center justify-between px-6 py-5">
@@ -229,17 +229,34 @@
                                 Gelirler
                             </h2>
 
-                            <p class="text-[13px] text-muted leading-tight">
+                            <p class="text-[13px] text-muted leading-tight" id="income-table-note">
                                 Bu ay: 3 kayıt
                             </p>
                         </div>
 
                         <!-- add income button -->
-                        <button class="flex items-center gap-1.5 rounded-[10px] bg-surface border border-border font-semibold text-[14px] text-foreground px-3.5 py-2.25" type="button">
+                        <button class="flex items-center gap-1.5 rounded-[10px] bg-surface border border-border 
+                        font-semibold text-[14px] text-foreground px-3.5 py-2.25 leading-tight" 
+                        type="button" id="add-income-button">
                             <span class="text-[16px]" aria-hidden="true">✚</span>
                             Gelir ekle
                         </button>
                     </div>
+
+                    <!-- income records table -->
+                    <table class="table-fixed w-full">
+
+                        <!-- column headers -->
+                        <thead>
+                            <tr class="bg-surface-2 border-b border-border">
+                                <th scope="col" class="py-2.5 pr-3 pl-6 text-muted text-[11px] font-semibold text-left tracking-[0.06em]">AÇIKLAMA</th>
+                                <th scope="col" class="py-2.5 pr-3 w-38 text-muted text-[11px] font-semibold text-left tracking-[0.06em]">TÜR</th>
+                                <th scope="col" class="py-2.5 pr-3 w-33 text-muted text-[11px] font-semibold text-left tracking-[0.06em]">TARİH</th>
+                                <th scope="col" class="py-2.5 pr-3 w-33 text-muted text-[11px] font-semibold text-left tracking-[0.06em]">TEKRAR</th>
+                                <th scope="col" class="py-2.5 pr-6 w-41 text-muted text-[11px] font-semibold text-right tracking-[0.06em]">TUTAR</th>
+                            </tr>
+                        </thead>
+                    </table>
                 </section>
 
                 <!-- expense table -->
