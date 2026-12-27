@@ -78,7 +78,7 @@
 
             <!-- add entry button -->
             <button
-                class="inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-[9px] text-[14px] font-semibold bg-accent text-on-accent"
+                class="inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-2.25 text-[14px] font-semibold bg-accent text-on-accent"
                 type="button">
                 <!-- icon -->
                 <span class="text-[16px]">✚</span>
@@ -244,9 +244,7 @@
                         </div>
 
                         <!-- add income button -->
-                        <button class="flex items-center gap-1.5 rounded-[10px] bg-surface border border-border 
-                        font-semibold text-[14px] text-foreground px-3.5 py-2.25 leading-tight" 
-                        type="button" id="add-income-button">
+                        <button class="flex items-center gap-1.5 rounded-[10px] bg-surface border border-border font-semibold text-[14px] text-foreground px-3.5 py-2.25 leading-tight" type="button" id="add-income-button">
                             <!-- icon -->
                             <span class="text-[16px]" aria-hidden="true">✚</span>
                             Gelir ekle
@@ -281,7 +279,7 @@
 
                                         <!-- note -->
                                         <p class="text-[12px] text-muted leading-tight">
-                                            Avanslı maaş · 1. ödeme 
+                                            Avanslı maaş · 1. ödeme
                                         </p>
                                     </div>
                                 </td>
@@ -289,18 +287,18 @@
                                 <td class="py-3.5 pr-3">
                                     <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[12px] font-medium leading-tight bg-badge-salary-bg text-badge-salary">
                                         <!-- dot -->
-                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Maaş 
+                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Maaş
                                     </span>
                                 </td>
                                 <!-- date -->
                                 <td class="py-3.5 pr-3 text-[14px] leading-tight">
-                                    5 Aralık 
+                                    5 Aralık
                                 </td>
                                 <!-- recurrence badge -->
                                 <td class="py-3.5 pr-3">
                                     <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[12px] font-medium leading-tight bg-accent-soft text-accent-text">
                                         <!-- dot -->
-                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Her ay 
+                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Her ay
                                     </span>
                                 </td>
                                 <!-- amount -->
@@ -345,42 +343,40 @@
                             </p>
                         </div>
 
-                            <!-- filter and add expense button -->
-                            <div class="flex items-center gap-3">
+                        <!-- filter and add expense button -->
+                        <div class="flex items-center gap-3">
 
-                                <!-- category filter -->
-                                <div class="flex items-center gap-0.5 p-0.75 rounded-[10px] bg-surface-2">
+                            <!-- category filter -->
+                            <div class="flex items-center gap-0.5 p-0.75 rounded-[10px] bg-surface-2">
 
-                                    <!-- all -->
-                                    <button class="px-2.5 py-1.25 rounded-lg border border-border bg-surface text-[12px] font-semibold text-foreground leading-tight" type="button">
-                                        Tümü <span id="count-all">6</span>
-                                    </button>
+                                <!-- all -->
+                                <button class="px-2.5 py-1.25 rounded-lg border border-border bg-surface text-[12px] font-semibold text-foreground leading-tight" type="button">
+                                    Tümü <span id="count-all">6</span>
+                                </button>
 
-                                    <!-- debt -->
-                                    <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
-                                        Borç <span id="count-debt">2</span>
-                                    </button>
+                                <!-- debt -->
+                                <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
+                                    Borç <span id="count-debt">2</span>
+                                </button>
 
-                                    <!-- spending -->
-                                    <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
-                                        Harcama <span id="count-spending">2</span>
-                                    </button>
+                                <!-- spending -->
+                                <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
+                                    Harcama <span id="count-spending">2</span>
+                                </button>
 
-                                    <!-- subscription -->
-                                    <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
-                                        Abonelik <span id="count-subscription">2</span>
-                                    </button>
-                                </div>
-                            
-                        <!-- add expense button -->
-                        <button class="flex items-center gap-1.5 rounded-[10px] bg-surface border border-border 
-                        font-semibold text-[14px] text-foreground px-3.5 py-2.25 leading-tight" 
-                        type="button" id="add-expense-button">
-                            <!-- icon -->
-                            <span class="text-[16px]" aria-hidden="true">✚</span>
-                            Gider ekle
-                        </button>
-                    </div>
+                                <!-- subscription -->
+                                <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
+                                    Abonelik <span id="count-subscription">2</span>
+                                </button>
+                            </div>
+
+                            <!-- add expense button -->
+                            <button class="flex items-center gap-1.5 rounded-[10px] bg-surface border border-border font-semibold text-[14px] text-foreground px-3.5 py-2.25 leading-tight" type="button" id="add-expense-button">
+                                <!-- icon -->
+                                <span class="text-[16px]" aria-hidden="true">✚</span>
+                                Gider ekle
+                            </button>
+                        </div>
                     </div>
 
                     <!-- expense records table -->
@@ -415,22 +411,22 @@
                                         </p>
                                     </div>
                                 </td>
-                                <!-- type badge -->
+                                <!-- category badge -->
                                 <td class="py-3.5 pr-3">
                                     <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[12px] font-medium leading-tight bg-badge-debt-bg text-badge-debt">
                                         <!-- dot -->
-                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Borç 
+                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Borç
                                     </span>
                                 </td>
                                 <!-- date -->
                                 <td class="py-3.5 pr-3 text-[14px] leading-tight">
-                                    15 Aralık 
+                                    15 Aralık
                                 </td>
                                 <!-- recurrence badge -->
                                 <td class="py-3.5 pr-3">
                                     <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[12px] font-medium leading-tight bg-accent-soft text-accent-text">
                                         <!-- dot -->
-                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Her ay 
+                                        <span class="size-1.5 rounded-full bg-current" aria-hidden="true"></span> Her ay
                                     </span>
                                 </td>
                                 <!-- amount -->
@@ -456,30 +452,165 @@
                         </tfoot>
                     </table>
                 </section>
-
             </div>
 
             <!-- side panel -->
             <aside class="w-95 shrink-0 flex flex-col gap-6">
 
                 <!-- salary settings -->
-                <section class="rounded-2xl border border-border bg-surface">
-                    <!-- title -->
-                    <h2 class="font-semibold text-[17px]">
-                        Maaş ayarı
-                    </h2>
+                <section class="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-4">
+
+                    <!-- title and note -->
+                    <div class="flex flex-col gap-1">
+                        <h2 class="font-semibold text-[17px] leading-tight">Maaş ayarı</h2>
+                        <p class="text-[13px] text-muted leading-tight">Maaşın nasıl yatıyor?</p>
+                    </div>
+
+                    <!-- salary form -->
+                    <form class="flex flex-col gap-4" id="salary-form">
+
+                        <!-- salary type -->
+                        <div class="flex gap-1 p-1 rounded-[10px] bg-surface-2">
+                            <button class="flex-1 py-2 rounded-lg bg-surface text-[13px] font-semibold text-foreground leading-tight shadow-sm" type="button" id="with-advance">Avanslı</button>
+                            <button class="flex-1 py-2 rounded-lg text-[13px] font-medium text-muted leading-tight" type="button" id="without-advance">Avanssız</button>
+                        </div>
+
+                        <!-- advance fields: hidden when there is no advance -->
+                        <div class="grid grid-cols-2 gap-3" id="advance-fields">
+
+                            <!-- advance day -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[12px] font-medium text-muted leading-tight" for="advance-day">Avans günü</label>
+                                <div class="flex items-center gap-2 px-3 py-2.5 rounded-[10px] bg-surface-2 border border-border focus-within:border-accent">
+                                    <span class="text-[14px] leading-tight" aria-hidden="true">🗓️</span>
+                                    <select class="w-full min-w-0 bg-surface-2 text-[14px] leading-tight outline-none" id="advance-day">
+                                        <option value="5">Her ayın 5'i</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- advance amount -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[12px] font-medium text-muted leading-tight" for="advance-amount">Avans tutarı</label>
+                                <div class="flex items-center gap-2 px-3 py-2.5 rounded-[10px] bg-surface-2 border border-border focus-within:border-accent">
+                                    <span class="text-[14px] leading-tight" aria-hidden="true">₺</span>
+                                    <input class="w-full min-w-0 bg-transparent text-[14px] leading-tight outline-none" type="number" min="0" step="0.01" id="advance-amount" value="18000">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- salary fields -->
+                        <div class="grid grid-cols-2 gap-3">
+
+                            <!-- salary day -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[12px] font-medium text-muted leading-tight" for="salary-day">Asıl maaş günü</label>
+                                <div class="flex items-center gap-2 px-3 py-2.5 rounded-[10px] bg-surface-2 border border-border focus-within:border-accent">
+                                    <span class="text-[14px] leading-tight" aria-hidden="true">🗓️</span>
+                                    <select class="w-full min-w-0 bg-surface-2 text-[14px] leading-tight outline-none" id="salary-day">
+                                        <option value="20">Her ayın 20'si</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- salary amount -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[12px] font-medium text-muted leading-tight" for="salary-amount">Kalan tutar</label>
+                                <div class="flex items-center gap-2 px-3 py-2.5 rounded-[10px] bg-surface-2 border border-border focus-within:border-accent">
+                                    <span class="text-[14px] leading-tight" aria-hidden="true">₺</span>
+                                    <input class="w-full min-w-0 bg-transparent text-[14px] leading-tight outline-none" type="number" min="0" step="0.01" id="salary-amount" value="22000">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- info note -->
+                        <div class="flex gap-2 p-2.5 rounded-[10px] bg-accent-soft text-accent-text text-[12px] leading-tight">
+                            <span aria-hidden="true">ⓘ</span>
+                            <p id="salary-note">Avanslı seçtiğinde iki ödeme tarihi girersin. İkisi de gelir tablosuna “Her ay” olarak eklenir.</p>
+                        </div>
+
+                        <!-- save button -->
+                        <button class="flex items-center justify-center px-3.5 py-2.25 rounded-[10px] bg-accent text-on-accent text-[14px] font-semibold leading-tight" type="submit">Kaydet</button>
+                    </form>
                 </section>
 
                 <!-- quick add expense -->
-                <section class="rounded-2xl border border-border bg-surface">
-                    <!-- title -->
-                    <h2 class="font-semibold text-[17px]">
-                        Hızlı gider ekle
-                    </h2>
+                <section class="rounded-2xl border border-border bg-surface p-5 flex flex-col gap-4">
+
+                    <!-- title and note -->
+                    <div class="flex flex-col gap-1">
+                        <h2 class="font-semibold text-[17px] leading-tight">Hızlı gider ekle</h2>
+                        <p class="text-[13px] text-muted leading-tight">Bu aya yeni bir gider gir</p>
+                    </div>
+
+                    <!-- expense form -->
+                    <form class="flex flex-col gap-4" id="expense-form">
+
+                        <!-- description -->
+                        <div class="flex flex-col gap-1.5">
+                            <label class="text-[12px] font-medium text-muted leading-tight" for="expense-name">Açıklama</label>
+                            <input class="w-full px-3 py-2.5 rounded-[10px] bg-surface-2 border border-border text-[14px] leading-tight outline-none placeholder:text-muted focus:border-accent" type="text" id="expense-name" placeholder="örn. YouTube Premium" required>
+                        </div>
+
+                        <!-- amount and day -->
+                        <div class="grid grid-cols-2 gap-3">
+
+                            <!-- amount -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[12px] font-medium text-muted leading-tight" for="expense-amount">Tutar</label>
+                                <div class="flex items-center gap-2 px-3 py-2.5 rounded-[10px] bg-surface-2 border border-border focus-within:border-accent">
+                                    <span class="text-[14px] text-muted leading-tight" aria-hidden="true">₺</span>
+                                    <input class="w-full min-w-0 bg-transparent text-[14px] leading-tight outline-none placeholder:text-muted" type="number" min="0.01" step="0.01" id="expense-amount" placeholder="0,00" required>
+                                </div>
+                            </div>
+
+                            <!-- day -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[12px] font-medium text-muted leading-tight" for="expense-day">Tarih</label>
+                                <div class="flex items-center gap-2 px-3 py-2.5 rounded-[10px] bg-surface-2 border border-border focus-within:border-accent">
+                                    <span class="text-[14px] leading-tight" aria-hidden="true">🗓️</span>
+                                    <select class="w-full min-w-0 bg-surface-2 text-[14px] leading-tight outline-none" id="expense-day" required>
+                                        <option value="">Gün seç</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- category -->
+                        <div class="flex flex-col gap-1.5">
+                            <p class="text-[12px] font-medium text-muted leading-tight">Kategori</p>
+                            <div class="flex gap-1 p-1 rounded-[10px] bg-surface-2">
+                                <button class="flex-1 py-2 rounded-lg text-[13px] font-medium text-muted leading-tight" type="button" id="category-debt">Borç</button>
+                                <button class="flex-1 py-2 rounded-lg text-[13px] font-medium text-muted leading-tight" type="button" id="category-spending">Harcama</button>
+                                <button class="flex-1 py-2 rounded-lg bg-surface text-[13px] font-semibold text-foreground leading-tight shadow-sm" type="button" id="category-subscription">Abonelik</button>
+                            </div>
+                        </div>
+
+                        <!-- monthly recurring switch -->
+                        <label class="relative flex items-center justify-between gap-3 p-3 rounded-[10px] border border-border cursor-pointer">
+
+                            <!-- switch text -->
+                            <span class="flex flex-col gap-0.5">
+                                <span class="text-[14px] font-semibold leading-tight">Her ay tekrar ediyor</span>
+                                <span class="text-[12px] text-muted leading-tight">Açıksa sonraki aylara otomatik eklenir</span>
+                            </span>
+
+                            <!-- real checkbox: visually hidden, JS reads its checked value -->
+                            <input class="peer sr-only" type="checkbox" id="expense-recurring" checked>
+
+                            <!-- switch: track is the span, knob is its ::after -->
+                            <span class="relative shrink-0 w-10 h-5.5 rounded-full bg-border peer-checked:bg-accent peer-focus-visible:outline-2 peer-focus-visible:outline-accent-text after:absolute after:top-0.5 after:left-0.5 after:size-4.5 after:rounded-full after:bg-surface after:transition-transform peer-checked:after:translate-x-4.5 peer-checked:after:bg-on-accent" aria-hidden="true"></span>
+                        </label>
+
+                        <!-- submit button -->
+                        <button class="flex items-center justify-center gap-1.5 px-3.5 py-2.25 rounded-[10px] bg-accent text-on-accent text-[14px] font-semibold leading-tight" type="submit">
+                            <span class="text-[16px]" aria-hidden="true">✚</span>
+                            Gideri ekle
+                        </button>
+                    </form>
                 </section>
             </aside>
         </div>
     </main>
-    
 </body>
 </html>
