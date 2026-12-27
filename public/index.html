@@ -320,7 +320,7 @@
 
                                 <!-- total amount -->
                                 <td id="income-table-total" class="py-4 pr-6 text-[16px] font-bold text-income text-right leading-tight">
-                                    +₺44.500,00
+                                    ₺44.500,00
                                 </td>
                             </tr>
                         </tfoot>
@@ -345,6 +345,33 @@
                             </p>
                         </div>
 
+                            <!-- filter and add expense button -->
+                            <div class="flex items-center gap-3">
+
+                                <!-- category filter -->
+                                <div class="flex items-center gap-0.5 p-0.75 rounded-[10px] bg-surface-2">
+
+                                    <!-- all -->
+                                    <button class="px-2.5 py-1.25 rounded-lg border border-border bg-surface text-[12px] font-semibold text-foreground leading-tight" type="button">
+                                        Tümü <span id="count-all">6</span>
+                                    </button>
+
+                                    <!-- debt -->
+                                    <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
+                                        Borç <span id="count-debt">2</span>
+                                    </button>
+
+                                    <!-- spending -->
+                                    <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
+                                        Harcama <span id="count-spending">2</span>
+                                    </button>
+
+                                    <!-- subscription -->
+                                    <button class="px-2.5 py-1.25 rounded-lg border border-transparent text-[12px] font-medium text-muted leading-tight" type="button">
+                                        Abonelik <span id="count-subscription">2</span>
+                                    </button>
+                                </div>
+                            
                         <!-- add expense button -->
                         <button class="flex items-center gap-1.5 rounded-[10px] bg-surface border border-border 
                         font-semibold text-[14px] text-foreground px-3.5 py-2.25 leading-tight" 
@@ -353,6 +380,7 @@
                             <span class="text-[16px]" aria-hidden="true">✚</span>
                             Gider ekle
                         </button>
+                    </div>
                     </div>
 
                     <!-- expense records table -->
