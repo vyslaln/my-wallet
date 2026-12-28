@@ -59,8 +59,8 @@
 
                 <!-- light theme button -->
                 <button
-                    class="text-foreground text-[13px] font-semibold inline-flex items-center gap-1.5 bg-surface rounded-full px-3 py-1.5 shadow-sm"
-                    type="button">
+                    class="text-foreground text-[13px] font-semibold inline-flex items-center gap-1.5 bg-surface rounded-full px-3 py-1.5 shadow-sm dark:bg-transparent dark:text-muted dark:shadow-none"
+                    type="button" id="light-theme-button">
                     <!-- icon -->
                     <span class="text-[14px]">🔆</span>
                     Açık
@@ -68,8 +68,8 @@
 
                 <!-- dark theme button -->
                 <button
-                    class="text-muted text-[13px] font-semibold inline-flex items-center gap-1.5 rounded-full px-3 py-1.5"
-                    type="button">
+                    class="text-muted text-[13px] font-semibold inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 dark:bg-surface dark:text-foreground dark:shadow-sm"
+                    type="button" id="dark-theme-button">
                     <!-- icon -->
                     <span class="text-[14px]">🌙</span>
                     Koyu
@@ -78,7 +78,7 @@
 
             <!-- add entry button -->
             <button
-                class="inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-[9px] text-[14px] font-semibold bg-accent text-on-accent"
+                class="inline-flex items-center gap-1.5 rounded-[10px] px-3.5 py-2.25 text-[14px] font-semibold bg-accent text-on-accent"
                 type="button">
                 <!-- icon -->
                 <span class="text-[16px]">✚</span>
@@ -620,5 +620,6 @@
             </aside>
         </div>
     </main>
+    <script src="./app.js"></script>
 </body>
 </html>

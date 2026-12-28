@@ -154,3 +154,10 @@ Setting Inter as the default font, Orbitron for display and Oswald for numbers
     --font-display: "Orbitron", sans-serif;
     --font-numbers: "Oswald", sans-serif;
 }
+
+/* show the pointer cursor on all enabled buttons */
+@layer base {
+    button:not(:disabled) {
+        cursor: pointer;
+    }
+}
